@@ -1,284 +1,149 @@
-# My Git Project
-
+git-project
 This is my first Git and DevOps mini project.
 
-## Tools Used
+Project Overview
 
-* Git
-* GitHub
-* Ubuntu
-* Gitea
-* SSH
+This beginner-friendly Git and DevOps project demonstrates how to create a local Git repository on Windows and push the same project to GitHub and a self-hosted Gitea server running on Ubuntu.
 
+Technologies Used
 
+Git
+GitHub
+Gitea
+Ubuntu Linux
+SSH
+VMware
+Windows
+Project Structure
 
-\# 🚀 First Project – Git \& DevOps
+text
 
-
-
-!\[Git](https://img.shields.io/badge/Git-Version\_Control-orange)
-
-!\[GitHub](https://img.shields.io/badge/GitHub-Repository-black)
-
-!\[Gitea](https://img.shields.io/badge/Gitea-Self\_Hosted-green)
-
-!\[HTML](https://img.shields.io/badge/HTML-Web\_Development-orange)
-
-
-
-\## 📌 Project Overview
-
-
-
-This is my first practical project based on Git and DevOps. The main aim of this project is to learn version control, repository management, and basic development workflows.
-
-
-
-This project demonstrates how to create, manage, track, and upload project files using Git, GitHub, and Gitea.
-
-
-
-\## 🎯 Objectives
-
-
-
-\- Understand Version Control Systems.
-
-\- Learn basic Git commands.
-
-\- Create and manage repositories.
-
-\- Upload projects to GitHub.
-
-\- Manage repositories using Gitea.
-
-\- Understand the basic DevOps workflow.
-
-\- Learn how to track and manage file changes.
-
-
-
-\## 🛠️ Technologies Used
-
-
-
-| Technology | Description |
-
-|---|---|
-
-| Git | Version Control System |
-
-| GitHub | Cloud-based repository hosting |
-
-| Gitea | Self-hosted Git platform |
-
-| HTML | Web page development |
-
-| Ubuntu | Linux operating system |
-
-| Windows | Development environment |
-
-| PowerShell | Command-line interface |
-
-
-
-\## 📂 Project Structure
-
-
-
-```text
-
-first-project/
-
+My-Git-Project/
 │
-
 ├── README.md
-
 ├── index.html
-
 └── notes.txt
+Create the Project Folder
 
-```
+Created a project folder named My-Git-Project on Windows.
 
+Initialize the Git Repository
 
+bash
 
-\## ⚙️ Installation and Setup
+git init
+Check Repository Status
 
+bash
 
+git status
+Add Project Files to Git
 
-\*\*Step 1: Install Git\*\*
-
-
-
-Download Git from:
-
-
-
-https://git-scm.com/downloads
-
-
-
-\*\*Step 2: Clone the Repository\*\*
-
-
-
-```bash
-
-git clone YOUR\_REPOSITORY\_URL
-
-```
-
-
-
-\*\*Step 3: Navigate to the Project\*\*
-
-
-
-```bash
-
-cd first-project
-
-```
-
-
-
-\*\*Step 4: Open the Project\*\*
-
-
-
-Open `index.html` in your web browser.
-
-
-
-\## 💻 Basic Git Commands
-
-
-
-| Command | Purpose |
-
-|---|---|
-
-| `git init` | Initialize repository |
-
-| `git status` | Check file status |
-
-| `git add .` | Add project files |
-
-| `git commit -m "message"` | Save changes |
-
-| `git log` | View commit history |
-
-| `git push` | Upload changes |
-
-| `git pull` | Download changes |
-
-| `git clone` | Clone a repository |
-
-
-
-\## 🔄 GitHub and Gitea Integration
-
-
-
-This project uses Git to manage source code in both GitHub and Gitea.
-
-
-
-\*\*GitHub:\*\* Used to store and manage the project online.
-
-
-
-\*\*Gitea:\*\* Used to understand self-hosted Git repository management.
-
-
-
-\### Uploading Changes
-
-
-
-```bash
+bash
 
 git add .
+Commit the Initial Project Files
 
-git commit -m "Updated project"
+bash
+
+git commit -m "Initial project commit"
+Rename the Default Branch to Main
+
+bash
+
+git branch -M main
+Verify GitHub SSH Authentication
+
+bash
+
+ssh -T git@github.com
+Connect the Local Repository to GitHub
+
+bash
+
+git remote add origin git@github.com:YOUR-USERNAME/my-git-project.git
+Push the Project to GitHub
+
+bash
+
+git push -u origin main
+Configure the Self-Hosted Gitea Server
+
+Gitea was hosted on an Ubuntu virtual machine.
+
+Server IP: 192.168.188.128
+Web Interface Port: 3000
+SSH Port: 22
+Gitea Web Interface:
+
+text
+
+http://192.168.188.128:3000
+Check the SSH Service and Listening Port
+
+bash
+
+sudo ss -tlnp | grep ssh
+Verify Gitea SSH Configuration
+
+bash
+
+sudo grep -E '^(SSH_DOMAIN|SSH_PORT|START_SSH_SERVER|SSH_LISTEN_PORT)' /etc/gitea/app.ini
+Connect the Local Repository to Gitea
+
+bash
+
+git remote add gitea git@192.168.188.128:arshid/my-git-project.git
+Push the Project to Gitea
+
+bash
+
+git push -u gitea main
+Verify GitHub and Gitea Remote Connections
+
+bash
+
+git remote -v
+Update the Project Files
+
+Added new content to notes.txt:
+
+bash
+
+echo "Learning DevOps through practical projects." >> notes.txt
+Verify the updated file:
+
+bash
+
+cat notes.txt
+Check and Commit the Updated Files
+
+bash
+
+git status
+git add .
+git commit -m "Update project notes"
+Push Updates to GitHub
+
+bash
 
 git push origin main
+Push Updates to Gitea
+
+bash
 
 git push gitea main
+Final Result
 
-```
+The same project was successfully hosted on two Git platforms:
 
+GitHub: Online Git hosting platform.
+Gitea: Self-hosted Git platform running on Ubuntu Linux.
+Learning Outcomes
 
-
-\## 📸 Project Screenshots
-
-
-
-\### GitHub Repository
-
-Add your GitHub repository screenshot here.
-
-
-
-\### Gitea Repository
-
-Add your Gitea repository screenshot here.
-
-
-
-\## 📚 Learning Outcomes
-
-
-
-\- Learned Git installation and configuration.
-
-\- Understood repository creation.
-
-\- Practiced adding and committing files.
-
-\- Learned pushing and pulling changes.
-
-\- Explored GitHub and Gitea.
-
-\- Understood basic DevOps concepts.
-
-
-
-\## 🚀 Future Enhancements
-
-
-
-\- Learn Git branching and merging.
-
-\- Implement SSH authentication.
-
-\- Explore GitHub Actions.
-
-\- Learn CI/CD pipelines.
-
-\- Explore Docker and containerization.
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Jesbin Scaria\*\*
-
-
-
-Git \& DevOps Beginner Project
-
-
-
-\## ⭐ Conclusion
-
-
-
-This project helped me understand the basics of Git, GitHub, Gitea, and version control. It provided practical experience in managing project files and maintaining repositories.
-
-
-
-\*\*Thank you for visiting my project!\*\*
-
+Understanding Git repository initialization.
+Learning how to track and commit project files.
+Working with GitHub and Gitea.
+Configuring SSH authentication.
+Managing multiple Git remotes.
+Pushing project updates to multiple remote repositories.
