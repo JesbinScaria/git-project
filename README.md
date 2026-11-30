@@ -10,7 +10,7 @@ This is my first Git and DevOps mini project.
 
 
 
-This beginner-friendly Git and DevOps project demonstrates how to create a local Git repository on Windows and push the same project to GitHub and a self-hosted Gitea server running on Ubuntu.
+This beginner-friendly Git and DevOps project demonstrates how to create a local Git repository on Windows and push the same project to GitHub and a git-project Gitea server running on Ubuntu.
 
 
 
@@ -174,11 +174,15 @@ Gitea was hosted on an Ubuntu virtual machine.
 
 
 
-\*\*Gitea Web Interface:\*\*
+Gitea Web Interface:
 
 
+
+```text
 
 http://192.168.60.128:3000
+
+```
 
 
 
@@ -212,7 +216,7 @@ sudo grep -E '^(SSH\_DOMAIN|SSH\_PORT|START\_SSH\_SERVER|SSH\_LISTEN\_PORT)' /et
 
 ```bash
 
-git remote add gitea git@192.168.60.128:arshid/git-project.git
+git remote add gitea git@192.168.188.128:arshid/self-hosted-git.git
 
 ```
 
@@ -258,7 +262,7 @@ echo "Learning DevOps through practical projects." >> notes.txt
 
 
 
-\## Verify the Updated File
+Verify the updated file:
 
 
 
@@ -324,10 +328,6 @@ The same project was successfully hosted on two Git platforms:
 
 
 
-Both platforms contain the same project files and updates.
-
-
-
 \## Learning Outcomes
 
 
@@ -343,16 +343,4 @@ Both platforms contain the same project files and updates.
 \- Managing multiple Git remotes.
 
 \- Pushing project updates to multiple remote repositories.
-
-
-
-\---
-
-
-
-\*\*Project:\*\* git-project
-
-
-
-\*\*Author:\*\* Jesbin Scaria
 
