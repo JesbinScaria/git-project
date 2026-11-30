@@ -1,8 +1,8 @@
-&#x20;git-project
+\# git-project
 
 
 
-
+This is my first Git and DevOps mini project.
 
 
 
@@ -54,7 +54,7 @@ git-project/
 
 
 
-\## 1. Create the Project Folder
+\## Create the Project Folder
 
 
 
@@ -62,7 +62,7 @@ Created a project folder named `git-project` on Windows.
 
 
 
-\## 2. Initialize the Git Repository
+\## Initialize the Git Repository
 
 
 
@@ -74,7 +74,7 @@ git init
 
 
 
-\## 3. Check Repository Status
+\## Check Repository Status
 
 
 
@@ -86,7 +86,7 @@ git status
 
 
 
-\## 4. Add Project Files to Git
+\## Add Project Files to Git
 
 
 
@@ -98,7 +98,7 @@ git add .
 
 
 
-\## 5. Commit the Initial Project Files
+\## Commit the Initial Project Files
 
 
 
@@ -110,7 +110,7 @@ git commit -m "Initial project commit"
 
 
 
-\## 6. Rename the Default Branch to Main
+\## Rename the Default Branch to Main
 
 
 
@@ -122,7 +122,7 @@ git branch -M main
 
 
 
-\## 7. Verify GitHub SSH Authentication
+\## Verify GitHub SSH Authentication
 
 
 
@@ -134,7 +134,7 @@ ssh -T git@github.com
 
 
 
-\## 8. Connect the Local Repository to GitHub
+\## Connect the Local Repository to GitHub
 
 
 
@@ -146,7 +146,7 @@ git remote add origin git@github.com:YOUR-USERNAME/git-project.git
 
 
 
-\## 9. Push the Project to GitHub
+\## Push the Project to GitHub
 
 
 
@@ -158,11 +158,11 @@ git push -u origin main
 
 
 
-\## 10. Configure the Self-Hosted Gitea Server
+\## Configure the Self-Hosted Gitea Server
 
 
 
-Gitea was hosted on an Ubuntu virtual machine using VMware.
+Gitea was hosted on an Ubuntu virtual machine.
 
 
 
@@ -182,7 +182,7 @@ http://192.168.60.128:3000
 
 
 
-\## 11. Check the SSH Service and Listening Port
+\## Check the SSH Service and Listening Port
 
 
 
@@ -194,7 +194,7 @@ sudo ss -tlnp | grep ssh
 
 
 
-\## 12. Verify Gitea SSH Configuration
+\## Verify Gitea SSH Configuration
 
 
 
@@ -206,7 +206,7 @@ sudo grep -E '^(SSH\_DOMAIN|SSH\_PORT|START\_SSH\_SERVER|SSH\_LISTEN\_PORT)' /et
 
 
 
-\## 13. Connect the Local Repository to Gitea
+\## Connect the Local Repository to Gitea
 
 
 
@@ -218,7 +218,7 @@ git remote add gitea git@192.168.60.128:arshid/git-project.git
 
 
 
-\## 14. Push the Project to Gitea
+\## Push the Project to Gitea
 
 
 
@@ -230,7 +230,7 @@ git push -u gitea main
 
 
 
-\## 15. Verify GitHub and Gitea Remote Connections
+\## Verify GitHub and Gitea Remote Connections
 
 
 
@@ -242,7 +242,7 @@ git remote -v
 
 
 
-\## 16. Update the Project Files
+\## Update the Project Files
 
 
 
@@ -258,7 +258,7 @@ echo "Learning DevOps through practical projects." >> notes.txt
 
 
 
-\## 17. Verify the Updated File
+\## Verify the Updated File
 
 
 
@@ -270,7 +270,7 @@ cat notes.txt
 
 
 
-\## 18. Check and Commit the Updated Files
+\## Check and Commit the Updated Files
 
 
 
@@ -286,7 +286,7 @@ git commit -m "Update project notes"
 
 
 
-\## 19. Push Updates to GitHub
+\## Push Updates to GitHub
 
 
 
@@ -298,7 +298,7 @@ git push origin main
 
 
 
-\## 20. Push Updates to Gitea
+\## Push Updates to Gitea
 
 
 
@@ -346,21 +346,13 @@ Both platforms contain the same project files and updates.
 
 
 
-\## Author
-
-
-
-\*\*Jesbin Scaria\*\*
-
-
-
-Git and DevOps Mini Project
-
-
-
 \---
 
 
 
-⭐ Thank you for visiting my project!
+\*\*Project:\*\* git-project
+
+
+
+\*\*Author:\*\* Jesbin Scaria
 
