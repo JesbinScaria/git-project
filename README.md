@@ -1,149 +1,366 @@
-git-project
+\# git-project
+
+
+
 This is my first Git and DevOps mini project.
 
-Project Overview
+
+
+\## Project Overview
+
+
 
 This beginner-friendly Git and DevOps project demonstrates how to create a local Git repository on Windows and push the same project to GitHub and a self-hosted Gitea server running on Ubuntu.
 
-Technologies Used
 
-Git
-GitHub
-Gitea
-Ubuntu Linux
-SSH
-VMware
-Windows
-Project Structure
 
-text
+\## Technologies Used
 
-My-Git-Project/
+
+
+\- Git
+
+\- GitHub
+
+\- Gitea
+
+\- Ubuntu Linux
+
+\- SSH
+
+\- VMware
+
+\- Windows
+
+
+
+\## Project Structure
+
+
+
+```text
+
+git-project/
+
 │
+
 ├── README.md
+
 ├── index.html
+
 └── notes.txt
-Create the Project Folder
 
-Created a project folder named My-Git-Project on Windows.
+```
 
-Initialize the Git Repository
 
-bash
+
+\## 1. Create the Project Folder
+
+
+
+Created a project folder named `git-project` on Windows.
+
+
+
+\## 2. Initialize the Git Repository
+
+
+
+```bash
 
 git init
-Check Repository Status
 
-bash
+```
+
+
+
+\## 3. Check Repository Status
+
+
+
+```bash
 
 git status
-Add Project Files to Git
 
-bash
+```
+
+
+
+\## 4. Add Project Files to Git
+
+
+
+```bash
 
 git add .
-Commit the Initial Project Files
 
-bash
+```
+
+
+
+\## 5. Commit the Initial Project Files
+
+
+
+```bash
 
 git commit -m "Initial project commit"
-Rename the Default Branch to Main
 
-bash
+```
+
+
+
+\## 6. Rename the Default Branch to Main
+
+
+
+```bash
 
 git branch -M main
-Verify GitHub SSH Authentication
 
-bash
+```
+
+
+
+\## 7. Verify GitHub SSH Authentication
+
+
+
+```bash
 
 ssh -T git@github.com
-Connect the Local Repository to GitHub
 
-bash
+```
 
-git remote add origin git@github.com:YOUR-USERNAME/my-git-project.git
-Push the Project to GitHub
 
-bash
+
+\## 8. Connect the Local Repository to GitHub
+
+
+
+```bash
+
+git remote add origin git@github.com:YOUR-USERNAME/git-project.git
+
+```
+
+
+
+\## 9. Push the Project to GitHub
+
+
+
+```bash
 
 git push -u origin main
-Configure the Self-Hosted Gitea Server
 
-Gitea was hosted on an Ubuntu virtual machine.
+```
 
-Server IP: 192.168.188.128
-Web Interface Port: 3000
-SSH Port: 22
-Gitea Web Interface:
 
-text
 
-http://192.168.188.128:3000
-Check the SSH Service and Listening Port
+\## 10. Configure the Self-Hosted Gitea Server
 
-bash
+
+
+Gitea was hosted on an Ubuntu virtual machine using VMware.
+
+
+
+\- \*\*Server IP:\*\* `192.168.60.128`
+
+\- \*\*Web Interface Port:\*\* `3000`
+
+\- \*\*SSH Port:\*\* `22`
+
+
+
+\*\*Gitea Web Interface:\*\*
+
+
+
+http://192.168.60.128:3000
+
+
+
+\## 11. Check the SSH Service and Listening Port
+
+
+
+```bash
 
 sudo ss -tlnp | grep ssh
-Verify Gitea SSH Configuration
 
-bash
+```
 
-sudo grep -E '^(SSH_DOMAIN|SSH_PORT|START_SSH_SERVER|SSH_LISTEN_PORT)' /etc/gitea/app.ini
-Connect the Local Repository to Gitea
 
-bash
 
-git remote add gitea git@192.168.188.128:arshid/my-git-project.git
-Push the Project to Gitea
+\## 12. Verify Gitea SSH Configuration
 
-bash
+
+
+```bash
+
+sudo grep -E '^(SSH\_DOMAIN|SSH\_PORT|START\_SSH\_SERVER|SSH\_LISTEN\_PORT)' /etc/gitea/app.ini
+
+```
+
+
+
+\## 13. Connect the Local Repository to Gitea
+
+
+
+```bash
+
+git remote add gitea git@192.168.60.128:arshid/git-project.git
+
+```
+
+
+
+\## 14. Push the Project to Gitea
+
+
+
+```bash
 
 git push -u gitea main
-Verify GitHub and Gitea Remote Connections
 
-bash
+```
+
+
+
+\## 15. Verify GitHub and Gitea Remote Connections
+
+
+
+```bash
 
 git remote -v
-Update the Project Files
 
-Added new content to notes.txt:
+```
 
-bash
+
+
+\## 16. Update the Project Files
+
+
+
+Added new content to `notes.txt`:
+
+
+
+```bash
 
 echo "Learning DevOps through practical projects." >> notes.txt
-Verify the updated file:
 
-bash
+```
+
+
+
+\## 17. Verify the Updated File
+
+
+
+```bash
 
 cat notes.txt
-Check and Commit the Updated Files
 
-bash
+```
+
+
+
+\## 18. Check and Commit the Updated Files
+
+
+
+```bash
 
 git status
-git add .
-git commit -m "Update project notes"
-Push Updates to GitHub
 
-bash
+git add .
+
+git commit -m "Update project notes"
+
+```
+
+
+
+\## 19. Push Updates to GitHub
+
+
+
+```bash
 
 git push origin main
-Push Updates to Gitea
 
-bash
+```
+
+
+
+\## 20. Push Updates to Gitea
+
+
+
+```bash
 
 git push gitea main
-Final Result
+
+```
+
+
+
+\## Final Result
+
+
 
 The same project was successfully hosted on two Git platforms:
 
-GitHub: Online Git hosting platform.
-Gitea: Self-hosted Git platform running on Ubuntu Linux.
-Learning Outcomes
 
-Understanding Git repository initialization.
-Learning how to track and commit project files.
-Working with GitHub and Gitea.
-Configuring SSH authentication.
-Managing multiple Git remotes.
-Pushing project updates to multiple remote repositories.
+
+\- \*\*GitHub:\*\* Online Git hosting platform.
+
+\- \*\*Gitea:\*\* Self-hosted Git platform running on Ubuntu Linux.
+
+
+
+Both platforms contain the same project files and updates.
+
+
+
+\## Learning Outcomes
+
+
+
+\- Understanding Git repository initialization.
+
+\- Learning how to track and commit project files.
+
+\- Working with GitHub and Gitea.
+
+\- Configuring SSH authentication.
+
+\- Managing multiple Git remotes.
+
+\- Pushing project updates to multiple remote repositories.
+
+
+
+\## Author
+
+
+
+\*\*Jesbin Scaria\*\*
+
+
+
+Git and DevOps Mini Project
+
+
+
+\---
+
+
+
+⭐ Thank you for visiting my project!
+
